@@ -1429,16 +1429,14 @@ html[dir="ltr"] .oy-about__pattern {
   font-weight: 700;
   text-shadow: var(--oy-hero-h2-shadow);
   word-wrap: break-word;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
+  display: inline-block;
 }
 
 .oy-hero__h2-icon {
   width: var(--oy-hero-h2-icon-size, 50px);
   height: var(--oy-hero-h2-icon-size, 50px);
-  flex: 0 0 auto;
+  display: inline-block;
+  vertical-align: middle;
   background:
     url("../images/patterns/from-logo-orange.svg")
     center / contain

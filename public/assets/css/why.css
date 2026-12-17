@@ -77,10 +77,10 @@
 }
 
 .oy-whybox__badge-pattern {
-  width: 29.55px;
-  height: 30.45px;
+  width: 34px;
+  height: 35px;
   left: 50%;
-  top: 21.49px;
+  top: 19.2px;
   position: absolute;
   background: url("../images/patterns/from-logo-orange.svg") center / contain no-repeat;
   z-index: 5;

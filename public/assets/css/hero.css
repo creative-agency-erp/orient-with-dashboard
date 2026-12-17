@@ -84,12 +84,12 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 8px;
 }
 
 .oy-hero__h2-icon {
-  width: var(--oy-hero-h2-icon-size, 44px);
-  height: var(--oy-hero-h2-icon-size, 44px);
+  width: var(--oy-hero-h2-icon-size, 50px);
+  height: var(--oy-hero-h2-icon-size, 50px);
   flex: 0 0 auto;
   background:
     url("../images/patterns/from-logo-orange.svg")

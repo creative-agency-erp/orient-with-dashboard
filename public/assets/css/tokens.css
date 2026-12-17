@@ -131,7 +131,7 @@
   --oy-section-text-line-height: 1.9;
   --oy-section-text-max-width: 980px;
 
-  --oy-section-title-icon-size: 44px;
+  --oy-section-title-icon-size: 50px;
   --oy-section-title-side-logo-size: 56px;
 
   --oy-about-pattern-width: 900px;
@@ -157,7 +157,7 @@
     --oy-section-title-font-size: 34px;
     --oy-section-title-line-height: 52px;
 
-    --oy-section-title-icon-size: 36px;
+    --oy-section-title-icon-size: 41px;
     --oy-section-text-max-width: 92vw;
 
     --oy-about-pattern-width: 680px;
@@ -194,7 +194,7 @@
     --oy-section-title-font-size: 28px;
     --oy-section-title-line-height: 42px;
     --oy-section-text-font-size: 16px;
-    --oy-section-title-icon-size: 28px;
+    --oy-section-title-icon-size: 32px;
 
     --oy-section-title-side-logo-size: 36px;
   }
